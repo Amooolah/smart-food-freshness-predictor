@@ -189,15 +189,19 @@ streamlit run app.py
 
 ## 📊 Model Performance
 
-The model was evaluated using a separate testing dataset.
+The Random Forest model was evaluated using a stratified train-test split and 5-fold cross-validation.
 
 | Metric | Result |
 |---|---:|
-| Accuracy | 99.82% |
+| Test Accuracy | 99.82% |
+| 5-Fold Cross-Validation Accuracy | 99.78% |
+| Cross-Validation Standard Deviation | 0.24% |
 | Training Samples | 6,492 |
 | Testing Samples | 1,623 |
 
-The model achieved excellent classification performance in distinguishing between GOOD and BAD food products.
+The model demonstrated consistent classification performance in distinguishing between GOOD and BAD food products across the evaluation folds.
+
+*Note: Performance results are based on the available dataset and may vary when applied to new data or real-world storage conditions.*
 
 ## 🛠️ Technologies Used
 
