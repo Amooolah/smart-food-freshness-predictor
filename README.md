@@ -144,17 +144,31 @@ streamlit run app.py
 - Model performance should be validated using independent external datasets.
 - Predictions depend on the quality and characteristics of the training dataset.
 
-
 ## 📸 Project Screenshots
 
-### Main Dashboard
-![Main Dashboard](screenshots/dashboard.png)
+### Screenshot 1
+![Screenshot 1](screenshots/photo_1_2026-12-15_19-44-16.jpg)
 
-### Prediction Results
-![Prediction Results](screenshots/prediction.png)
+### Screenshot 2
+![Screenshot 2](screenshots/photo_2_2026-12-15_19-44-16.jpg)
 
-### Prediction History
-![Prediction History](screenshots/history.png)
+### Screenshot 3
+![Screenshot 3](screenshots/photo_2026-12-15_19-36-32.jpg)
+
+### Screenshot 4
+![Screenshot 4](screenshots/photo_4_2026-12-15_19-44-16.jpg)
+
+### Screenshot 5
+![Screenshot 5](screenshots/photo_6_2026-12-15_19-44-16.jpg)
+
+### Screenshot 6
+![Screenshot 6](screenshots/photo_8_2026-12-15_19-44-16.jpg)
+
+### Screenshot 7
+![Screenshot 7](screenshots/photo_10_2026-12-15_19-44-16.jpg)
+
+### Screenshot 8
+![Screenshot 8](screenshots/photo_11_2026-12-15_19-44-16.jpg)
 
 ## 👩‍💻 Author
 
