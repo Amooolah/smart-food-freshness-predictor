@@ -199,6 +199,18 @@ The model was evaluated using a separate testing dataset.
 
 The model achieved excellent classification performance in distinguishing between GOOD and BAD food products.
 
+## 🛠️ Technologies Used
+
+- **Python** – Programming Language
+- **Streamlit** – Interactive Web Application
+- **Pandas** – Data Manipulation
+- **NumPy** – Numerical Computing
+- **Scikit-learn** – Machine Learning
+- **Joblib** – Model Saving and Loading
+- **Plotly** – Interactive Data Visualization
+- **Openpyxl** – Excel Data Processing
+- **Git & GitHub** – Version Control
+
 ## 👩‍💻 Author
 
 Machine Learning & Data Science Project
