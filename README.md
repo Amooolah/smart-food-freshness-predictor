@@ -144,8 +144,21 @@ streamlit run app.py
 - Model performance should be validated using independent external datasets.
 - Predictions depend on the quality and characteristics of the training dataset.
 
+
+## 📸 Project Screenshots
+
+### Main Dashboard
+![Main Dashboard](screenshots/dashboard.png)
+
+### Prediction Results
+![Prediction Results](screenshots/prediction.png)
+
+### Prediction History
+![Prediction History](screenshots/history.png)
+
 ## 👩‍💻 Author
 
 Machine Learning & Data Science Project
 
 **Smart Food Freshness Predictor**
+
