@@ -170,6 +170,9 @@ streamlit run app.py
 ### Screenshot 8
 ![Screenshot 8](screenshots/photo_11_2026-12-15_19-44-16.jpg)
 
+### Screenshot 9
+![ Screenshot 9](screenshots/photo_2026-12-15_20-23-15.jpg)
+
 ## 👩‍💻 Author
 
 Machine Learning & Data Science Project
