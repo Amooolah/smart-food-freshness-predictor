@@ -27,3 +27,9 @@ Thumbs.db
 
 # Prediction History
 data/processed/prediction_history.csv
+
+# External Strawberry MATLAB research files
+data/raw/Strawberry/
+
+# Raw datasets - keep local
+data/raw/
