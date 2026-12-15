@@ -173,6 +173,20 @@ streamlit run app.py
 ### Screenshot 9
 ![ Screenshot 9](screenshots/photo_2026-12-15_20-23-15.jpg)
 
+## 🚀 How to Run the Project
+
+### 1. Clone the Repository
+git clone https://github.com/Amooolah/smart-food-freshness-predictor.git
+
+### 2. Navigate to the Project Folder
+cd smart-food-freshness-predictor
+
+### 3. Install Dependencies
+pip install -r requirements.txt
+
+### 4. Run the Application
+streamlit run app.py
+
 ## 👩‍💻 Author
 
 Machine Learning & Data Science Project
