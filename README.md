@@ -187,6 +187,18 @@ pip install -r requirements.txt
 ### 4. Run the Application
 streamlit run app.py
 
+## 📊 Model Performance
+
+The model was evaluated using a separate testing dataset.
+
+| Metric | Result |
+|---|---:|
+| Accuracy | 99.82% |
+| Training Samples | 6,492 |
+| Testing Samples | 1,623 |
+
+The model achieved excellent classification performance in distinguishing between GOOD and BAD food products.
+
 ## 👩‍💻 Author
 
 Machine Learning & Data Science Project
