@@ -1,0 +1,151 @@
+# 🌱 Smart Food Freshness Predictor
+
+## 📌 Project Overview
+
+Smart Food Freshness Predictor is a Machine Learning project designed to classify the freshness condition of fruits and vegetables into two categories: **GOOD** and **BAD**.
+
+The system analyzes environmental sensor data, including temperature, humidity, light intensity, and CO₂ levels, to predict the condition of food products.
+
+The project also includes an interactive dashboard built with Streamlit to display predictions, analytics, and prediction history.
+
+## 🎯 Project Objectives
+
+- Predict food freshness conditions using Machine Learning.
+- Analyze environmental factors affecting food freshness.
+- Provide an interactive dashboard for real-time predictions.
+- Store and visualize prediction history.
+- Support better food quality monitoring.
+
+## 📊 Dataset Description
+
+The dataset contains 10,995 original records and includes the following features:
+
+| Feature | Description |
+|---|---|
+| Fruit | Fruit or produce type |
+| Temp | Temperature |
+| Humid (%) | Humidity |
+| Light (Fux) | Light intensity |
+| CO2 (pmm) | CO₂ level |
+| Class | Freshness condition (GOOD/BAD) |
+
+## 🧹 Data Preprocessing
+
+The preprocessing stage included:
+
+- Handling inconsistent class labels.
+- Removing duplicate records.
+- Checking missing values.
+- Preparing categorical and numerical features.
+- Encoding the fruit category for Machine Learning.
+
+After preprocessing, the dataset contained **8,115 records**.
+
+## 🤖 Machine Learning Model
+
+The project uses a **Random Forest Classifier** with a Scikit-learn Pipeline.
+
+The pipeline includes:
+- One-Hot Encoding for categorical features.
+- Numerical feature processing.
+- Random Forest classification.
+
+## 📈 Model Evaluation
+
+The model achieved the following results on the test dataset:
+
+| Metric | Result |
+|---|---:|
+| Accuracy | 99.82% |
+| Cross-validation Mean Accuracy | 99.78% |
+
+The model was evaluated using a train-test split and 5-fold cross-validation.
+
+## 📊 Interactive Dashboard
+
+The application is developed using Streamlit and includes:
+
+- Fruit selection and environmental inputs.
+- GOOD/BAD freshness predictions.
+- Prediction probability visualization.
+- Prediction history stored in CSV.
+- Dashboard statistics.
+- Classification distribution chart.
+- Predictions by fruit type.
+- Date filtering.
+- CSV export functionality.
+
+## 🛠️ Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Streamlit
+- Plotly
+- Joblib
+- VS Code
+
+## 📁 Project Structure
+
+```text
+smart-food-freshness-predictor/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+│
+├── data/
+│   ├── raw/
+│   └── processed/
+│
+├── models/
+│   └── freshness_model.pkl
+│
+├── src/
+├── notebooks/
+├── reports/
+├── database/
+├── dashboard/
+└── web/
+```
+
+## ⚙️ Installation and Usage
+
+### 1. Clone the repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd smart-food-freshness-predictor
+```
+
+### 3. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Run the application
+
+```bash
+streamlit run app.py
+```
+
+## ⚠️ Limitations
+
+- The current model classifies freshness into GOOD and BAD categories.
+- It does not estimate the exact remaining shelf life in days.
+- Model performance should be validated using independent external datasets.
+- Predictions depend on the quality and characteristics of the training dataset.
+
+## 👩‍💻 Author
+
+Machine Learning & Data Science Project
+
+**Smart Food Freshness Predictor**

@@ -1,0 +1,9 @@
+Feature,Importance
+remainder__Light (Fux),0.33172609418235105
+remainder__Humid (%),0.24137834966838925
+remainder__Temp,0.22255638574671127
+remainder__CO2 (pmm),0.1085845563541184
+fruit__Fruit_Banana,0.03089450709870468
+fruit__Fruit_Tomato,0.02721457275344907
+fruit__Fruit_Orange,0.02316332570519946
+fruit__Fruit_Pineapple,0.014482208491076712
